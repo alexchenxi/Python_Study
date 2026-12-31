@@ -1,0 +1,7 @@
+# 1.找到未加密的参数
+# 2. 参数进行加密（按网易的逻辑）
+# 3. 请求到网易，拿到评论信息
+
+import requests
+url='https://music.163.com/weapi/comment/resource/comments/get?csrf_token='
+# "params=GF%2BEqsYNba9Izy3fE97EI1dZZ1jRDKRRdUyZTnO2f1Yl6jsa%2BYbnVsZ5hHcBDroZBUEWKfkWFYdiyCt8bdhsQ1qRQsD%2FBsMP5zO%2F3as3Ulw%3D&encSecKey=d282f2d3219df6e47fc283f14d177a5092f26ccbfc73518c7b912f5d2060dc37a8fe927a5549f14509832286e78c819612521b51551013bcfeccf79c0ab5f9d2895ced40ab91a0aefef222cd468be09fbdaaab7d442479da4be1b29efe7498cd8cc53bfdae9fe35159e2a641fcc6b744c8541a34a9cf971b6394fa95587e8817"
